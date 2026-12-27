@@ -1,0 +1,11 @@
+{
+  "name": "CYBER SHIELD CA",
+  "short_name": "CYBER SHIELD CA",
+  "description": "Central Asia Cyber Threat Intelligence command center",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#050b16",
+  "theme_color": "#050b16",
+  "orientation": "any",
+  "icons": []
+}
